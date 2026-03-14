@@ -1,0 +1,28 @@
+{
+  "name": "@striderlabs/mcp-carvana",
+  "version": "1.0.0",
+  "description": "MCP connector for Carvana car marketplace",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-carvana": "dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --outfile=dist/index.js --external:@modelcontextprotocol/sdk",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["mcp", "carvana", "cars", "marketplace", "modelcontextprotocol"],
+  "author": "Strider Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ]
+}
